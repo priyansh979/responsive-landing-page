@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Codveda Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Codveda</h1>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="themeToggle" class="toggle-btn">🌙</button>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-text" data-aos="fade-down">
+      <h2>Welcome to Codveda</h2>
+      <p>Your future in tech starts here. Join us on a journey of innovation.</p>
+      <a href="#features" class="btn">Explore Features</a>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <h2 data-aos="fade-up">Our Features</h2>
+    <div class="feature-grid">
+      <div class="feature-card" data-aos="fade-up">
+        <i class="fas fa-code fa-2x"></i>
+        <h3>Web Development</h3>
+        <p>We build modern, fast, and SEO-optimized websites.</p>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+        <i class="fas fa-mobile-alt fa-2x"></i>
+        <h3>App Development</h3>
+        <p>Robust apps built using the latest frameworks and tools.</p>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+        <i class="fas fa-robot fa-2x"></i>
+        <h3>AI & Automation</h3>
+        <p>Empower your business with intelligent automation solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 data-aos="zoom-in">Get in Touch</h2>
+    <form data-aos="fade-up">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Codveda Technology. All rights reserved.</p>
+    <p>Email: support@codveda.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+</body>
+</html>
